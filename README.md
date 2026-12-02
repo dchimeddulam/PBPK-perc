@@ -8,17 +8,16 @@
 
 The modeling workflow has several steps and components. The diagram below shows each step and its inputs and outputs.
 
-## A workflow describing the steps of modeling processes and their inputs and outputs
-
 ![A workflow describing the steps of modeling processes and their inputs and outputs](https://github.com/ChimkaD/PBPK-perc/blob/main/Model%20Files/Figure%201.jpg)
 
+*Figure 1. Modeling workflow: steps, inputs, and outputs.*
 
 ## Repository contents
 
 - **Data/**: in vivo PK data in Collaborative Cross mice
 - **Model files/**: Bayesian PBPK model files
 - **Analysis/**: Analysis of model outputs in R
-- **GSA/**: global sensitivity analysis files
+- **GSA/**: Global Sensitivity Analysis files
 
 ## Software
 
@@ -34,3 +33,7 @@ The modeling workflow has several steps and components. The diagram below shows 
 - Hsieh NH, Reisfeld B, Chiu WA. pksensi: an R package to apply sensitivity analysis in pharmacokinetic modeling. 58th SOT Annual Meeting, Baltimore, MD, March 10–14, 2019.
 
 *Originally shared at github.com/ChimkaD/PBPK-perc.*
+
+## Contact
+
+Chimeddulam Dalaijamts: [LinkedIn](https://www.linkedin.com/in/chimeddulam-dalaijamts-565a9134/)
