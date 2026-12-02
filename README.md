@@ -6,14 +6,18 @@
 
 ## About
 
+The modeling workflow has several steps and components. The diagram below shows each step and its inputs and outputs.
+
+## A workflow describing the steps of modeling processes and their inputs and outputs
+
 ![A workflow describing the steps of modeling processes and their inputs and outputs](https://github.com/ChimkaD/PBPK-perc/blob/main/Model%20Files/Figure%201.jpg)
 
 
 ## Repository contents
 
-- **Data/**: [short description]
-- **Model files/**: [short description]
-- **Analysis/**: [short description]
+- **Data/**: in vivo PK data in Collaborative Cross mice
+- **Model files/**: Bayesian PBPK model files
+- **Analysis/**: Analysis of model outputs in R
 - **GSA/**: global sensitivity analysis files
 
 ## Software
