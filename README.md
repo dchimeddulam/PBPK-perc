@@ -1,24 +1,32 @@
-# PBPK-perc in 3 + CC-45 strains of mice
-This repository includes available files of PBPK modeling, MC/MCMC simulation and analysis of results of a manuscript titled 'Quantitative Characterization of Population-wide Tissue- and Metabolite-specific Variability in Perchloroethylene Toxicokinetics in Male Mice' submitted to Tox.Sci.
+# Bayesian population PBPK model of perchloroethylene (PERC) in 3 + 45 Collaborative Cross mouse strains
 
-The modeling processes are complex comprised with different steps and components. 
+**Paper:** Dalaijamts C, Cichocki JA, Luo YS, Rusyn I, Chiu WA. 2021. Quantitative characterization of population-wide tissue- and metabolite-specific variability in perchloroethylene toxicokinetics in male mice. *Toxicological Sciences* 182(2): 168–182. https://doi.org/10.1093/toxsci/kfab057
 
-Following diagram will help to undertand a whole picture of the current Bayesian population PBPK model.
+**MCMC output data:** Dryad, https://doi.org/10.5061/dryad.brv15dv94
 
-Stages of the PBPK modeling run on softwares as follow:
-  - MCMC simulations of preliminary and final models were run on MCSim v.5.6.5 software on Linux/Unix environment in Terra cluster in the High Performance Research Center, Texas A&M University.
-  - Global Sensitivity analysis was run on 'pksensi' version 1.2.0 R package developed by our lab.
-  - Evaluation of model fits were run on MCSim v.5.6.5 software on Windows.
-  - Dose metric predictions were run on MCSim under R on Windows.
-
-## A workflow describing the steps of modeling processes and their inputs and outputs
+## About
 
 ![A workflow describing the steps of modeling processes and their inputs and outputs](https://github.com/ChimkaD/PBPK-perc/blob/main/Model%20Files/Figure%201.jpg)
 
 
-# References
-https://www.gnu.org/software/mcsim/
+## Repository contents
 
-https://github.com/nanhung/MCSim_under_R
+- **Data/**: [short description]
+- **Model files/**: [short description]
+- **Analysis/**: [short description]
+- **GSA/**: global sensitivity analysis files
 
-Hsieh NH, Reisfeld B, Chiu WA. pksensi: an R package to apply sensitivity analysis in pharmacokinetic modeling. 58th SOT Annual Meeting, Baltimore, USA, March 10–14, 2019.
+## Software
+
+- **MCMC simulations** (preliminary and final models): MCSim v5.6.5 on Linux, Terra cluster, High Performance Research Computing, Texas A&M University
+- **Global sensitivity analysis:** `pksensi` R package v1.2.0 (developed in the Chiu lab, Texas A&M University)
+- **Model fit evaluation:** MCSim v5.6.5 on Windows
+- **Dose-metric predictions:** MCSim under R on Windows
+
+## References
+
+- GNU MCSim: https://www.gnu.org/software/mcsim/
+- MCSim under R: https://github.com/nanhung/MCSim_under_R
+- Hsieh NH, Reisfeld B, Chiu WA. pksensi: an R package to apply sensitivity analysis in pharmacokinetic modeling. 58th SOT Annual Meeting, Baltimore, MD, March 10–14, 2019.
+
+*Originally shared at github.com/ChimkaD/PBPK-perc.*
